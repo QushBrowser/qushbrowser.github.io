@@ -1,0 +1,34 @@
+# Qush
+
+> Qush is a lightweight, privacy-focused Android browser with Reading mode, built-in QBlock ad filtering, and optional AI tools via MCP. It is designed for novels, long articles, video, and short dramas, and keeps browsing data on the device.
+
+## Key facts
+
+- Platform: Android 8.0 and newer
+- Price: Free, no account required
+- Size: About 560 KB
+- Ad filtering: Built-in QBlock on-device; optional filter lists are off by default; filtering works only inside Qush and does not guarantee every ad will be blocked.
+- AI: Optional local MCP server, off by default, 24-hour token, unencrypted HTTP on a trusted local network only.
+- Reading: Reading mode, bookshelf, EPUB import, read-aloud, and on-device reading progress.
+- Files and tools: Image, text, HTML, PDF, and DOCX previews; archive extraction; printing or saving as PDF; document and QR/barcode scanning; night and forced-dark modes.
+- Languages: English, Simplified Chinese, Traditional Chinese, Spanish, Brazilian Portuguese, European Portuguese, Russian, and Indonesian.
+- Scope: Qush does not host books, articles, or videos and does not bypass DRM, paywalls, or logins. Save only content you have the right to use.
+
+## Pages
+
+- [Home](https://qushbrowser.github.io/)
+- [English](https://qushbrowser.github.io/)
+- [简体中文](https://qushbrowser.github.io/zh-Hans/)
+- [繁體中文](https://qushbrowser.github.io/zh-Hant/)
+- [Español](https://qushbrowser.github.io/es/)
+- [Português (Brasil)](https://qushbrowser.github.io/pt-BR/)
+- [Português](https://qushbrowser.github.io/pt/)
+- [Русский](https://qushbrowser.github.io/ru/)
+- [Bahasa Indonesia](https://qushbrowser.github.io/id/)
+- [Privacy Policy](https://qushbrowser.github.io/privacy.html) (English only)
+
+## Contact
+
+- Developer: Qush
+- Support: appsservice0214@gmail.com
+- GitHub: https://github.com/QushBrowser

@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Qush — 极简、快速、AI 原生的浏览器</title>
+<meta name="description" content="Qush 是一个极简、快速、AI 原生、隐私优先的浏览器，内置 QBlock 广告过滤。看小说、刷视频、追短剧，数据留在你的设备上。">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://qushbrowser.github.io/zh-Hans/">
+<link rel="alternate" hreflang="zh-Hans" href="https://qushbrowser.github.io/zh-Hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://qushbrowser.github.io/zh-Hant/">
+<link rel="alternate" hreflang="en" href="https://qushbrowser.github.io/">
+<link rel="alternate" hreflang="es" href="https://qushbrowser.github.io/es/">
+<link rel="alternate" hreflang="pt" href="https://qushbrowser.github.io/pt/">
+<link rel="alternate" hreflang="pt-BR" href="https://qushbrowser.github.io/pt-BR/">
+<link rel="alternate" hreflang="ru" href="https://qushbrowser.github.io/ru/">
+<link rel="alternate" hreflang="id" href="https://qushbrowser.github.io/id/">
+<link rel="alternate" hreflang="x-default" href="https://qushbrowser.github.io/">
+<meta property="og:title" content="Qush — 极简、快速、AI 原生的浏览器">
+<meta property="og:description" content="极简、快速、AI 原生、隐私优先，内置 QBlock 广告过滤。看小说、刷视频、追短剧。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://qushbrowser.github.io/zh-Hans/">
+<meta property="og:site_name" content="Qush">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://qushbrowser.github.io/assets/og-image-zh-Hans.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Qush — 极简、快速、AI 原生的浏览器">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Qush — 极简、快速、AI 原生的浏览器">
+<meta name="twitter:description" content="极简、快速、AI 原生、隐私优先，内置 QBlock 广告过滤。看小说、刷视频、追短剧。">
+<meta name="twitter:image" content="https://qushbrowser.github.io/assets/og-image-zh-Hans.png">
+<meta name="twitter:image:alt" content="Qush — 极简、快速、AI 原生的浏览器">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="text/markdown" href="/llms.txt" title="LLM-friendly summary">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://qushbrowser.github.io/#website",
+      "url": "https://qushbrowser.github.io/zh-Hans/",
+      "name": "Qush",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://qushbrowser.github.io/#organization",
+      "name": "Qush",
+      "url": "https://github.com/QushBrowser",
+      "sameAs": [
+        "https://github.com/QushBrowser"
+      ],
+      "email": "appsservice0214@gmail.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "appsservice0214@gmail.com"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://qushbrowser.github.io/#app",
+      "name": "Qush",
+      "url": "https://qushbrowser.github.io/zh-Hans/",
+      "description": "Qush 是一个极简、快速、AI 原生、隐私优先的浏览器，内置 QBlock 广告过滤。看小说、刷视频、追短剧，数据留在你的设备上。",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Android 8.0+",
+      "softwareVersion": "0.2.0",
+      "fileSize": "560KB",
+      "inLanguage": [
+        "zh-CN",
+        "zh-TW",
+        "en",
+        "es",
+        "pt",
+        "pt-BR",
+        "ru",
+        "id"
+      ],
+      "downloadUrl": "https://qushbrowser.github.io/download/qush.apk",
+      "screenshot": [
+        "https://qushbrowser.github.io/assets/screenshots/zh-Hans/home.png",
+        "https://qushbrowser.github.io/assets/screenshots/zh-Hans/reader.png",
+        "https://qushbrowser.github.io/assets/screenshots/zh-Hans/toc.png",
+        "https://qushbrowser.github.io/assets/screenshots/zh-Hans/settings.png"
+      ],
+      "publisher": {
+        "@id": "https://qushbrowser.github.io/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://qushbrowser.github.io/zh-Hans/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qush 是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Qush 是一款轻量、隐私优先的 Android 浏览器，内置阅读模式、QBlock 广告过滤，并可通过 MCP 使用可选的 AI 工具。它适合看小说、读长文、看视频和追短剧，浏览数据留在你的设备上。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qush 免费吗？需要账号吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Qush 免费使用，无需账号；不包含分析或广告 SDK，浏览数据留在你的设备上。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "QBlock 广告过滤是怎么工作的？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "QBlock 在 Qush 内本机过滤广告、跟踪器、弹窗和干扰元素，并拦截自动跨站跳转。内置规则直接生效；EasyList、EasyPrivacy 等可选过滤列表默认关闭，可在设置中启用或更新。广告过滤仅在 Qush 内生效，不保证过滤所有广告。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可选的 AI / MCP 功能是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Qush 可以运行本地 MCP server，让同一 Wi-Fi 下的 AI 客户端读取页面、管理标签、截图并与页面元素交互。该功能默认关闭，使用 24 小时 token，连接使用未加密的 HTTP；请只在信任的网络中开启。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以阅读、保存和打印什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "阅读模式提供干净的正文视图，可调整排版、主题并使用朗读；可以保存文章、导入 EPUB 书籍，书架和阅读进度保存在本机。支持预览图片、文本、HTML、PDF 和 DOCX 文件，解压压缩包，以及打印页面或文件、保存为 PDF。Qush 不托管书籍、文章或视频，不绕过 DRM、付费墙或登录；请只保存你有权使用的内容。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "支持哪些 Android 版本和语言？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Qush 支持 Android 8.0 及以上，提供英语、简体中文、繁体中文、西班牙语、巴西葡萄牙语、欧洲葡萄牙语、俄语和印尼语。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip-link" href="#main" data-i18n="skip">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/zh-Hans/" aria-label="Qush"><span class="brand-mark" aria-hidden="true"></span>Qush</a>
+    <nav class="product-nav" aria-label="主导航" data-i18n-aria-label="nav.label">
+      <a href="#reading" data-i18n="nav.reading">阅读</a>
+      <a href="#clean" data-i18n="nav.clean">干净浏览</a>
+      <a href="#ai">AI</a>
+      <a href="#more" data-i18n="nav.more">更多</a>
+      <a href="#faq" data-i18n="nav.faq">常见问题</a>
+      <a href="#download" data-i18n="nav.download">下载</a>
+    </nav>
+    <div class="header-tools">
+      <details class="lang-menu" id="language-menu">
+        <summary aria-label="语言" data-i18n-aria-label="nav.language">
+          <svg class="icon-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18M12 3c2.7 2.5 4 5.5 4 9s-1.3 6.5-4 9c-2.7-2.5-4-5.5-4-9s1.3-6.5 4-9Z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+        </summary>
+        <div class="lang-options">
+          <a class="lang-option" href="/" hreflang="en" data-lang="en">English</a>
+          <a class="lang-option" href="/zh-Hans/" hreflang="zh-Hans" data-lang="zh-Hans" aria-current="true">简体中文</a>
+          <a class="lang-option" href="/zh-Hant/" hreflang="zh-Hant" data-lang="zh-Hant">繁體中文</a>
+          <a class="lang-option" href="/es/" hreflang="es" data-lang="es">Español</a>
+          <a class="lang-option" href="/pt-BR/" hreflang="pt-BR" data-lang="pt-BR">Português (Brasil)</a>
+          <a class="lang-option" href="/pt/" hreflang="pt" data-lang="pt">Português</a>
+          <a class="lang-option" href="/ru/" hreflang="ru" data-lang="ru">Русский</a>
+          <a class="lang-option" href="/id/" hreflang="id" data-lang="id">Bahasa Indonesia</a>
+        </div>
+      </details>
+      <a class="nav-github" href="https://github.com/QushBrowser" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+        <svg class="icon-github" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+        <span>GitHub</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span><span data-i18n="hero.eyebrow">极简 · 高速 · 隐私 · 内容优先</span></p>
+      <h1><span data-i18n="hero.title1">AI 原生的浏览器</span><span class="accent" data-i18n="hero.period">。</span></h1>
+      <p class="lede" data-i18n="hero.lede">Qush 是一个极简、快速、隐私优先的浏览器。看小说、刷视频、追短剧，都在这里；数据留在你的设备上。</p>
+      <!-- TODO: replace the placeholder download URLs and QR image before launch. -->
+      <div class="hero-actions">
+        <a class="button" href="https://qushbrowser.github.io/download/qush.apk" download="qush.apk">
+          <span data-i18n="download.directCta">下载 APK</span>
+          <span class="button-size" data-i18n="download.size">约 560 KB</span>
+        </a>
+        <a class="button button-outline" href="https://play.google.com/store/apps/details?id=com.qush.browser" target="_blank" rel="noopener noreferrer">
+          <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+          <span>Google Play</span>
+        </a>
+        <details class="qr-download">
+          <summary class="button button-outline">
+            <svg class="icon-qr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4V4Zm10 0h6v6h-6V4ZM4 14h6v6H4v-6Zm10 3h3v3h-3v-3Zm3-3h3v3h-3v-3Z" fill="currentColor"/></svg>
+            <span data-i18n="download.qrTitle">扫码下载</span>
+          </summary>
+          <div class="qr-panel">
+            <img src="/assets/qr-download.png" width="512" height="512" alt="Qush 下载二维码" data-i18n-alt="download.qrAlt">
+            <p data-i18n="download.qrBody">用手机扫描二维码，直接下载。</p>
+          </div>
+        </details>
+      </div>
+      <p class="download-note" data-i18n="download.requirements">Android 8.0 及以上 · 免费 · 无需账号</p>
+      <dl class="hero-facts">
+        <div><dt data-i18n="hero.fact1Label">极简</dt><dd data-i18n="hero.fact1Value">界面收起来</dd></div>
+        <div><dt data-i18n="hero.fact2Label">高速</dt><dd data-i18n="hero.fact2Value">打开就快</dd></div>
+        <div><dt data-i18n="hero.fact3Label">AI</dt><dd data-i18n="hero.fact3Value">原生体验</dd></div>
+        <div><dt data-i18n="hero.fact4Label">隐私</dt><dd data-i18n="hero.fact4Value">默认开启</dd></div>
+      </dl>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-orbit" aria-hidden="true"></div>
+      <figure class="phone-frame">
+        <picture>
+          <source type="image/webp" srcset="/assets/screenshots/zh-Hans/home-720.webp">
+          <img src="/assets/screenshots/zh-Hans/home.png" width="1080" height="2400" alt="Qush 浏览器首页" data-i18n-alt="hero.alt" data-i18n-src="home" fetchpriority="high" decoding="async">
+        </picture>
+      </figure>
+      <p class="hero-caption"><span data-i18n="hero.captionMode">首页</span><span data-i18n="hero.captionWork">搜索 · 标签 · 书架</span></p>
+    </div>
+  </section>
+
+  <section class="spotlight" id="reading">
+    <div class="wrap spotlight-grid reverse">
+      <div class="spotlight-text">
+        <div class="spotlight-intro">
+          <p class="section-label" data-i18n="reading.label">01 / 阅读</p>
+          <h2><span data-i18n="reading.title1">把网页，</span><br><span data-i18n="reading.title2">变成一本好书。</span></h2>
+          <p class="spotlight-lede" data-i18n="reading.body">识别目录页和章节页，直接进入阅读模式。目录会缓存，下一章提前准备；字号、行距、页边距、主题和朗读，都按你的习惯来。</p>
+        </div>
+        <ul class="spotlight-list">
+          <li>
+            <strong data-i18n="reading.point1Title">自动进入</strong>
+            <span data-i18n="reading.point1Body">开启后，目录页从第一章开始，章节页停在当前章；普通文章也可以从菜单手动进入。</span>
+          </li>
+          <li>
+            <strong data-i18n="reading.point2Title">排版与朗读</strong>
+            <span data-i18n="reading.point2Body">字号、行距、页边距、夜间主题，以及自动续章的听书。</span>
+          </li>
+          <li>
+            <strong data-i18n="reading.point3Title">书架</strong>
+            <span data-i18n="reading.point3Body">收藏、阅读进度和章节缓存，可导入 EPUB；书架支持多选整理。</span>
+          </li>
+        </ul>
+      </div>
+      <div class="spotlight-visual">
+        <figure class="phone-frame">
+          <picture>
+            <source type="image/webp" srcset="/assets/screenshots/zh-Hans/toc-720.webp">
+            <img src="/assets/screenshots/zh-Hans/toc.png" width="1080" height="2400" loading="lazy" decoding="async" alt="Qush 阅读模式的目录与书架面板" data-i18n-alt="reading.alt" data-i18n-src="reading">
+          </picture>
+        </figure>
+        <p class="hero-caption"><span data-i18n="reading.captionMode">阅读模式</span><span data-i18n="reading.captionWork">目录 · 书架 · 朗读</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="spotlight clean-section" id="clean">
+    <div class="wrap spotlight-grid">
+      <div class="spotlight-text">
+        <div class="spotlight-intro">
+          <p class="section-label" data-i18n="clean.label">02 / 干净浏览</p>
+          <h2><span data-i18n="clean.title1">少一点干扰，</span><br><span data-i18n="clean.title2">留在门外。</span></h2>
+          <p class="spotlight-lede" data-i18n="clean.body">QBlock 在本机过滤广告、跟踪、弹窗和干扰元素，并拦截自动跨站跳转。内置规则直接生效；可选过滤列表默认关闭，可按需启用和更新；也能按站点开关。浏览数据只留在设备上。</p>
+        </div>
+        <ul class="spotlight-list">
+          <li>
+            <strong data-i18n="clean.point1Title">本机过滤</strong>
+            <span data-i18n="clean.point1Body">网络拦截、元素隐藏和自动跨站跳转拦截都在本机处理；地址栏盾牌显示已拦截数量。</span>
+          </li>
+          <li>
+            <strong data-i18n="clean.point2Title">列表可订阅</strong>
+            <span data-i18n="clean.point2Body">EasyList、EasyPrivacy、anti-AD 等，兼容 uBlock Origin 常见规则语法，随时更新，不把规则打进安装包。</span>
+          </li>
+          <li>
+            <strong data-i18n="clean.point3Title">隐私默认开启</strong>
+            <span data-i18n="clean.point3Body">无账号、无云同步、无分析 SDK；可屏蔽图片；无痕模式独立隔离，退出即清理。</span>
+          </li>
+        </ul>
+      </div>
+      <div class="spotlight-visual">
+        <div class="qblock-card" aria-hidden="true">
+          <div class="qblock-head">
+            <span class="qblock-mark">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2 19 6v5.2c0 4.4-2.9 7.5-7 8.8-4.1-1.3-7-4.4-7-8.8V6l7-2.8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m9.2 12 2 2 3.6-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <div><strong>QBlock</strong><span data-i18n="clean.qblockStatus">本机过滤</span></div>
+            <span class="qblock-toggle"></span>
+          </div>
+          <div class="qblock-list">
+            <div class="qblock-row"><span data-i18n="clean.rowBuiltin">内置规则</span><i>✓</i></div>
+            <div class="qblock-row"><span>EasyList</span><span class="qblock-tag" data-i18n="clean.rowOptional">可选</span></div>
+            <div class="qblock-row"><span>EasyPrivacy</span><span class="qblock-tag" data-i18n="clean.rowOptional">可选</span></div>
+          </div>
+          <div class="qblock-foot">
+            <span data-i18n="clean.siteToggle">按站点开关</span>
+            <div class="qblock-chips">
+              <span data-i18n="clean.chip1">无账号</span>
+              <span data-i18n="clean.chip2">无云同步</span>
+              <span data-i18n="clean.chip3">无分析</span>
+            </div>
+          </div>
+        </div>
+        <p class="hero-caption"><span>QBlock</span><span data-i18n="clean.captionWork">本机过滤 · 可选列表</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MCP configuration example. The app shows the live URL and temporary token. -->
+  <section class="ai" id="ai">
+    <div class="wrap">
+      <p class="section-label">03 / AI · MCP</p>
+      <div class="ai-grid">
+        <div class="ai-copy">
+          <h2><span data-i18n="ai.title1">浏览器，</span><br><span data-i18n="ai.title2">也是 AI 的工具。</span></h2>
+          <p data-i18n="ai.body">Qush 可以作为 MCP server，被 Claude Code、Codex、DeepSeek Harness 等直接使用。把网页、阅读上下文和浏览能力，接进你已有的 AI 工作流。</p>
+          <p data-i18n="ai.body2">同一 Wi-Fi 下的 AI 客户端可以列出、打开、切换和关闭标签页，导航、读取、快照和截图页面，点击、填写、输入和选择元素，并运行页面 JavaScript。</p>
+          <div class="ai-clients">
+            <span class="ai-clients-label" data-i18n="ai.clientsLabel">适用于</span>
+            <span>Claude Code</span>
+            <span>Codex</span>
+            <span>DeepSeek Harness</span>
+            <span class="ai-clients-more" data-i18n="ai.clientsMore">等智能体工具</span>
+          </div>
+        </div>
+        <div class="ai-terminal" aria-label="MCP 配置示例" data-i18n-aria-label="ai.terminalLabel">
+          <div class="ai-terminal-bar"><span class="ai-dots"><i></i><i></i><i></i></span><span>qush · mcp</span></div>
+          <pre><code>{
+  "<span class="code-key">mcpServers</span>": {
+    "<span class="code-key">qush</span>": {
+      "<span class="code-key">type</span>": "<span class="code-str">http</span>",
+      "<span class="code-key">url</span>": "<span class="code-str">http://192.168.1.8:8787/mcp</span>",
+      "<span class="code-key">headers</span>": {
+        "<span class="code-key">Authorization</span>": "<span class="code-str">Bearer qush_…</span>"
+      }
+    }
+  }
+}</code></pre>
+          <p class="ai-terminal-note" data-i18n="ai.note">默认关闭，仅监听局域网，使用 24 小时临时 token；没有桌面 CLI，也没有云端中转。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="more" id="more">
+    <div class="wrap">
+      <div class="more-head">
+        <p class="section-label" data-i18n="more.label">04 / 更多</p>
+        <h2><span data-i18n="more.title1">还有这些，</span><br><span data-i18n="more.title2">日常都用得上。</span></h2>
+      </div>
+      <div class="more-grid">
+        <article class="more-card">
+          <span class="more-num">01</span>
+          <h3 data-i18n="more.card1Title">视频与短剧</h3>
+          <p data-i18n="more.card1Body">全屏、画中画、自动播放、记忆播放进度；页内视频支持滑动快进，内嵌播放器可单独打开。</p>
+        </article>
+        <article class="more-card">
+          <span class="more-num">02</span>
+          <h3 data-i18n="more.card2Title">多标签</h3>
+          <p data-i18n="more.card2Body">每个标签保留自己的页面、历史和滚动位置，切换不重载。</p>
+        </article>
+        <article class="more-card">
+          <span class="more-num">03</span>
+          <h3 data-i18n="more.card3Title">工具箱</h3>
+          <p data-i18n="more.card3Body">资源嗅探、下载与 HLS、文档扫描、压缩包解压、内置图片/文本/HTML/PDF/DOCX 查看器、打印、离线网页和页内查找。</p>
+        </article>
+        <article class="more-card">
+          <span class="more-num">04</span>
+          <h3 data-i18n="more.card4Title">夜间与桌面模式</h3>
+          <p data-i18n="more.card4Body">夜间和强制深色、Android/iPhone/桌面 UA、默认浏览器、二维码与条形码扫描、分享。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <div class="more-head">
+        <p class="section-label" data-i18n="faq.label">06 / 常见问题</p>
+        <h2><span data-i18n="faq.title1">常见问题，</span><br><span data-i18n="faq.title2">一次说清。</span></h2>
+      </div>
+      <dl class="faq-facts">
+        <div><dt data-i18n="faq.fact1Label">平台</dt><dd data-i18n="faq.fact1Value">Android 8.0 及以上</dd></div>
+        <div><dt data-i18n="faq.fact2Label">体积</dt><dd data-i18n="faq.fact2Value">约 560 KB</dd></div>
+        <div><dt data-i18n="faq.fact3Label">价格</dt><dd data-i18n="faq.fact3Value">免费，无需账号</dd></div>
+        <div><dt data-i18n="faq.fact4Label">广告过滤</dt><dd data-i18n="faq.fact4Value">内置 QBlock，本机处理</dd></div>
+        <div><dt data-i18n="faq.fact5Label">AI</dt><dd data-i18n="faq.fact5Value">可选 MCP，默认关闭</dd></div>
+        <div><dt data-i18n="faq.fact6Label">语言</dt><dd data-i18n="faq.fact6Value">8 种语言</dd></div>
+      </dl>
+      <div class="faq-list">
+        <details>
+          <summary data-i18n="faq.q1">Qush 是什么？</summary>
+          <p data-i18n="faq.a1">Qush 是一款轻量、隐私优先的 Android 浏览器，内置阅读模式、QBlock 广告过滤，并可通过 MCP 使用可选的 AI 工具。它适合看小说、读长文、看视频和追短剧，浏览数据留在你的设备上。</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q2">Qush 免费吗？需要账号吗？</summary>
+          <p data-i18n="faq.a2">Qush 免费使用，无需账号；不包含分析或广告 SDK，浏览数据留在你的设备上。</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q3">QBlock 广告过滤是怎么工作的？</summary>
+          <p data-i18n="faq.a3">QBlock 在 Qush 内本机过滤广告、跟踪器、弹窗和干扰元素，并拦截自动跨站跳转。内置规则直接生效；EasyList、EasyPrivacy 等可选过滤列表默认关闭，可在设置中启用或更新。广告过滤仅在 Qush 内生效，不保证过滤所有广告。</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q4">可选的 AI / MCP 功能是什么？</summary>
+          <p data-i18n="faq.a4">Qush 可以运行本地 MCP server，让同一 Wi-Fi 下的 AI 客户端读取页面、管理标签、截图并与页面元素交互。该功能默认关闭，使用 24 小时 token，连接使用未加密的 HTTP；请只在信任的网络中开启。</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q5">可以阅读、保存和打印什么？</summary>
+          <p data-i18n="faq.a5">阅读模式提供干净的正文视图，可调整排版、主题并使用朗读；可以保存文章、导入 EPUB 书籍，书架和阅读进度保存在本机。支持预览图片、文本、HTML、PDF 和 DOCX 文件，解压压缩包，以及打印页面或文件、保存为 PDF。Qush 不托管书籍、文章或视频，不绕过 DRM、付费墙或登录；请只保存你有权使用的内容。</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q6">支持哪些 Android 版本和语言？</summary>
+          <p data-i18n="faq.a6">Qush 支持 Android 8.0 及以上，提供英语、简体中文、繁体中文、西班牙语、巴西葡萄牙语、欧洲葡萄牙语、俄语和印尼语。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="download">
+    <div class="wrap cta-grid">
+      <div class="cta-copy">
+        <p class="section-label" data-i18n="cta.label">05 / 下载</p>
+        <h2><span data-i18n="cta.title1">轻一点，</span><br><span data-i18n="cta.title2">现在就用。</span></h2>
+        <p data-i18n="cta.body">下载后就能开始阅读；数据始终留在你的设备上。</p>
+        <div class="hero-actions">
+          <a class="button" href="https://qushbrowser.github.io/download/qush.apk" download="qush.apk">
+            <span data-i18n="download.directCta">下载 APK</span>
+            <span class="button-size" data-i18n="download.size">约 560 KB</span>
+          </a>
+          <a class="button button-outline" href="https://play.google.com/store/apps/details?id=com.qush.browser" target="_blank" rel="noopener noreferrer">
+            <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+            <span>Google Play</span>
+          </a>
+        </div>
+        <p class="download-note" data-i18n="download.requirements">Android 8.0 及以上 · 免费 · 无需账号</p>
+      </div>
+      <div class="cta-qr">
+        <img src="/assets/qr-download.png" width="512" height="512" loading="lazy" decoding="async" alt="Qush 下载二维码" data-i18n-alt="download.qrAlt">
+        <p data-i18n="download.qrBody">用手机扫描二维码，直接下载。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="brand">Qush</span>
+    <span>© 2026 Qush</span>
+  </div>
+</footer>
+
+<script src="/assets/i18n.js" defer></script>
+<script>
+  (() => {
+    const qr = document.querySelector(".qr-download");
+    if (!qr) return;
+    const summary = qr.querySelector("summary");
+    const panel = qr.querySelector(".qr-panel");
+    let closeTimer = 0;
+    let pointerType = "";
+
+    const open = () => {
+      window.clearTimeout(closeTimer);
+      qr.open = true;
+    };
+    const close = () => {
+      window.clearTimeout(closeTimer);
+      closeTimer = window.setTimeout(() => { qr.open = false; }, 120);
+    };
+
+    qr.addEventListener("pointerdown", (event) => { pointerType = event.pointerType; });
+    qr.addEventListener("pointerenter", (event) => {
+      if (event.pointerType === "mouse") open();
+    });
+    qr.addEventListener("pointerleave", (event) => {
+      if (event.pointerType === "mouse") close();
+    });
+    summary.addEventListener("click", (event) => {
+      if (event.detail > 0 && pointerType === "mouse") event.preventDefault();
+    });
+    document.addEventListener("click", (event) => {
+      if (qr.open && !qr.contains(event.target)) qr.open = false;
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && qr.open) qr.open = false;
+    });
+
+    qr.addEventListener("toggle", () => {
+      if (!qr.open || !panel) return;
+      requestAnimationFrame(() => {
+        const actions = qr.closest(".hero-actions");
+        if (!actions) return;
+        const spaceBelow = window.innerHeight - actions.getBoundingClientRect().bottom;
+        panel.classList.toggle("qr-panel-above", spaceBelow < panel.offsetHeight + 24);
+      });
+    });
+  })();
+</script>
+</body>
+</html>

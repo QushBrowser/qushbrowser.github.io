@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Qush Privacy Policy</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --accent: #2f6bff;
+    --ink: #111318;
+    --muted: #62615c;
+    --bg: #f3efe6;
+    --card: #fffdf8;
+    --line: rgba(17, 19, 24, .14);
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    --serif: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#f2eee5; --muted:#aaa69d; --bg:#0b1220; --card:#111a2b; --line:rgba(243,239,230,.16); }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.8 var(--sans); -webkit-font-smoothing: antialiased; }
+  main { max-width: 860px; margin: 0 auto; padding: 56px 24px 96px; }
+  h1 { margin: 0 0 8px; font-family: var(--serif); font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 500; letter-spacing: -.035em; }
+  h2 { margin: 2.2em 0 .6em; padding-top: .5em; border-top: 1px solid var(--line); font-family: var(--serif); font-size: 1.3rem; font-weight: 600; }
+  h3 { margin: 1.7em 0 .4em; font-size: 1.03rem; }
+  p, li { max-width: 72ch; }
+  .meta { color: var(--muted); margin: 0 0 24px; font-size: .9rem; }
+  .nav { display:flex; gap:18px; flex-wrap:wrap; margin: 18px 0 30px; }
+  .nav a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  .lang { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: clamp(22px, 4vw, 34px); margin: 26px 0; }
+  code { background: rgba(127,127,127,.12); padding: .12em .35em; border-radius: 4px; }
+  a { color: var(--accent); }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 36px 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Qush Privacy Policy</h1>
+  <p class="meta">Effective date: 2026-12-31 · App: Qush (<code>com.qush.browser</code>)</p>
+
+  <section class="lang" lang="en">
+    <h2 style="border-top:0;margin-top:0">Qush Privacy Policy</h2>
+    <p>Qush (package name: <code>com.qush.browser</code>, “the app”) is an Android browser provided by <strong>Qush</strong> (“we”, “us”). This policy explains how the app handles data related to browsing on your device. Please read it before using Qush.</p>
+
+    <h3>1. We do not collect your browsing data</h3>
+    <p>The app has no account system and does not operate a developer server that collects user data. It contains no analytics, advertising, or crash-reporting SDK. We do not upload your browsing history, bookmarks, bookshelf, reading progress, or settings to our servers, and we do not sell or share that data.</p>
+
+    <h3>2. Data stored on your device</h3>
+    <p>To provide browser and reading features, the app stores the following locally: tab URLs, titles, and page state used to restore tabs; browsing history, bookmarks, and search suggestions; bookshelf entries, book metadata, chapter cache, and reading progress; downloads, offline pages, PDFs, screenshots, and images saved by document scan; filter-list files; app settings, per-site settings, recent playback positions, folders authorized through the system file picker, reading themes, and font preferences; and cookies, site storage, and cache managed by Android WebView.</p>
+    <p>This data remains on your device until you clear it in the app, clear the app's storage in Android settings, or uninstall the app. Android backup is disabled (<code>allowBackup=false</code>), so this local data is not copied to other devices by system backup.</p>
+    <p>Incognito mode uses a separate WebView profile and clears that session's cookies and site storage when the incognito session ends. Browsing history is not written to the local history store. Downloads you save, screenshots, offline pages, document scans, and items you intentionally add to bookmarks or the bookshelf may still remain on the device and must be cleared manually.</p>
+    <p>You can view files saved by the app and manage saved files in Downloads/Files, or authorize Qush to access a specific folder through the system folder picker; access applies only to the folder you choose and can be removed in the app at any time. After you confirm, other apps can also use the system “Open with” or share menu to open images, text, HTML, PDF, DOCX, or archives with Qush's built-in viewers, or to import an EPUB into the bookshelf; the viewers read files on your device and never upload them.</p>
+
+    <h3>3. Network requests when you visit sites</h3>
+    <p>When you open a page, play media, or download a file, Android System WebView sends the request directly to the website or download server. Those sites may receive your IP address, user agent, cookies, information you submit in forms, and the URLs of requested resources. Their data practices are governed by their own privacy policies and are not controlled by us.</p>
+    <p>The app does not provide a proxy or VPN service and does not route page requests through our servers. QBlock ad filtering runs locally. Filter lists are off by default; when you enable or update a list, the app downloads or updates rule files from their maintainers (for example, adblockplus.org, easylist.to, or anti-ad.net); those servers may receive your IP address and the app's QBlock user agent, but not your browsing history or page content. Filter lists are third-party open data, and their maintenance is not controlled by us. The app can open HTTP sites. HTTP traffic is not encrypted; prefer HTTPS sites. Your carrier or Wi-Fi provider may still see domain names and traffic metadata.</p>
+    <p>Android System WebView may use system services such as Safe Browsing depending on device or system settings; that behavior belongs to the system component and is governed by the relevant service's privacy policy. When a site asks you to upload a file, the app opens the Android system file picker; only the file you select and confirm is provided to that site.</p>
+    <p>When you print a page or file, Android's print service sends the document to the printer or save destination you choose. Qush does not receive a copy of the printed document.</p>
+    <p>Access and save only content you have the right to use. The app does not provide a way to bypass DRM, paywalls, or logins; do not use it to download, save, or redistribute content you do not have the right to use.</p>
+
+    <h3>4. Camera permission</h3>
+    <p>Camera permission is requested only when you actively use QR scanning or document scanning. Scanning recognizes QR codes and barcodes, and you can also choose an image through the system file picker and decode it on-device. Document scanning photographs a page and provides cropping, rotation, and enhancement modes. Scanner frames are not saved or uploaded; document scans are saved to the app's download folder on your device only when you tap Save. You can deny camera permission and continue using the browser.</p>
+
+    <h3>5. Notifications, text-to-speech, and playback</h3>
+    <p>The app uses local notifications to show download progress, offline saves, text-to-speech (TTS), audio playback status, and the MCP server's running state. These notifications are not used for marketing. Text-to-speech uses the system TTS engine configured on your device. Text is passed to that engine; if the engine uses a cloud service, text may be transmitted under that engine's privacy policy. The app does not operate a TTS server.</p>
+
+    <h3>6. MCP / AI tools (optional)</h3>
+    <p>Qush includes an optional Model Context Protocol (MCP) feature, off by default. Qush starts a local MCP server only after you enable it in Settings → AI &amp; agents → AI tools (MCP) and accept a second confirmation; while running, it shows an ongoing notification.</p>
+    <p>When enabled, you can send the LAN address and 24-hour temporary token shown in Settings to an AI client that you choose. On the same local network, that client can list, open, switch, and close tabs; read page text and snapshots; capture screenshots; click, fill, type, hover, or select page elements; and run JavaScript in the page. This content is sent directly to your chosen client over the local network, not through our servers and not to the cloud. We do not collect or store it.</p>
+    <p>Please note: the MCP connection uses unencrypted HTTP, so other people on the same Wi-Fi may be able to intercept traffic; use it only on a trusted network. While MCP is on, tabs—including incognito tabs—may be accessible to the client. The token expires after 24 hours; turning the feature off, token expiry, or removing Qush from recents stops the service and revokes the token immediately. You can turn MCP off in Settings at any time.</p>
+
+    <h3>7. Third-party components</h3>
+    <p>The app uses AndroidX WebKit (compatibility with Android System WebView) and ZXing core (on-device QR and barcode decoding). These components do not include analytics or advertising services operated by the app's developer. QBlock filter lists (such as EasyList, EasyPrivacy, anti-AD, Fanboy's Annoyance, EasyList Cookie, and Fanboy's Social) are third-party open rule data provided by their maintainers under their own licenses; they are used only as local rule files and do not include analytics or advertising services.</p>
+
+    <h3>8. Children</h3>
+    <p>The app is not directed to children under 13 and does not collect children's personal information. Because a browser can reach the open web, minors should use it with a guardian's guidance. We do not vary core features based on a user's age.</p>
+
+    <h3>9. Your choices</h3>
+    <ul>
+      <li>Clear history, cache, cookies, or enable “clear on exit” in the app;</li>
+      <li>clear the app's storage in Android system settings;</li>
+      <li>uninstall the app to remove local data;</li>
+      <li>turn off ad filtering, image blocking, JavaScript, or third-party cookies for a site from the page menu;</li>
+      <li>manage or update filter lists in Settings;</li>
+      <li>manage saved files or remove authorized folders in Downloads/Files;</li>
+      <li>turn off MCP in Settings → AI &amp; agents → AI tools (MCP), which stops the local service and revokes the temporary token immediately;</li>
+      <li>use Incognito mode to reduce local browsing records.</li>
+    </ul>
+    <p>The app has no accounts, so no account-deletion process is required.</p>
+
+    <h3>10. Security</h3>
+    <p>The app stores data locally and relies on Android System WebView security. Keep Android and Android System WebView up to date. No network transmission can be guaranteed to be completely secure; avoid submitting sensitive information to untrusted sites.</p>
+
+    <h3>11. Changes and contact</h3>
+    <p>If the app's features or data practices change, we will update this policy and its effective date. For questions:<br>
+    Developer: <strong>Qush</strong><br>
+    Email: <strong>appsservice0214@gmail.com</strong></p>
+  </section>
+</main>
+</body>
+</html>
