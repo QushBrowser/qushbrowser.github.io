@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Qush demo — Special use foreground service (local MCP server)</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f4f6f9; color: #111827; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.55; }
+  main { max-width: 760px; margin: 0 auto; padding: 28px 20px 48px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; margin-bottom: 22px; }
+  .brand span.dot { width: 12px; height: 12px; border-radius: 50%; background: #2563eb; display: inline-block; }
+  .card { background: #fff; border: 1px solid #e5e7eb; border-radius: 16px; padding: 24px; }
+  .eyebrow { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #6b7280; margin: 0 0 6px; }
+  h1 { font-size: 22px; line-height: 1.3; margin: 0 0 10px; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .92em; background: #f3f4f6; padding: 1px 5px; border-radius: 5px; }
+  p { margin: 0 0 14px; color: #374151; }
+  .video-wrap { margin: 20px auto 24px; max-width: 380px; }
+  video { display: block; width: 100%; height: auto; border-radius: 14px; background: #000; border: 1px solid #e5e7eb; }
+  h2 { font-size: 16px; margin: 22px 0 10px; }
+  ol { margin: 0; padding-left: 20px; color: #374151; }
+  li { margin-bottom: 8px; }
+  .meta { margin-top: 22px; padding-top: 14px; border-top: 1px solid #e5e7eb; font-size: 13px; color: #6b7280; }
+  a { color: #2563eb; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand"><span class="dot"></span>Qush Browser</div>
+  <div class="card">
+    <p class="eyebrow">Google Play foreground service declaration · demo recording</p>
+    <h1>Special use (<code>FOREGROUND_SERVICE_SPECIAL_USE</code>)</h1>
+    <p>English-UI screen recording of Qush (<code>com.qush.browser</code>) showing the optional local-network MCP server: off by default, enabled only by explicit user action and confirmation, visible through an ongoing notification, and stopped by the user.</p>
+
+    <div class="video-wrap">
+      <video controls playsinline preload="metadata" poster="videos/special-use-poster.jpg" width="720" height="1600">
+        <source src="videos/special-use.mp4" type="video/mp4">
+        <a href="videos/special-use.mp4">Download the demo video (MP4)</a>
+      </video>
+    </div>
+
+    <h2>What the recording shows</h2>
+    <ol>
+      <li>In <strong>Settings → AI tools (MCP)</strong>, the server is <strong>Off</strong> by default.</li>
+      <li>The user turns on <strong>Enable MCP server</strong>. A confirmation dialog explains that a local-network AI client with the temporary token can control Qush tabs and pages, that the token expires after 24 hours and is cleared when turned off, and that the connection uses unencrypted HTTP on the local network.</li>
+      <li>After the user taps <strong>Enable</strong>, the <code>specialUse</code> foreground service starts. Qush shows the local listening address and a temporary 24-hour token for the user to paste into their own AI client, and the settings screen shows “Listening on 10.0.2.16:8787”.</li>
+      <li>The user presses Home and opens the notification shade. The ongoing notification shows “Qush MCP is on”, the local listening address and token expiry, and a <strong>Turn off</strong> action.</li>
+      <li>The user taps <strong>Turn off</strong>. The service stops, the token is cleared, the notification is removed, and returning to Qush shows the server <strong>Off</strong>.</li>
+    </ol>
+
+    <p class="meta">English UI · unedited screen recording · silent (no audio) · the token shown in the recording is temporary and was revoked when the server was turned off · <a href="videos/special-use.mp4">direct MP4 link</a></p>
+  </div>
+</main>
+</body>
+</html>
